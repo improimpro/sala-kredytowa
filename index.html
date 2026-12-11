@@ -93,7 +93,10 @@
   .frame .fallback { margin:8px 12px 12px; font-size:14px; color:var(--muted); }
   .booking .q { margin:20px 0 0; font-size:15px; }
 
-  .contact { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; }
+  .contact { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:24px; }
+  .ccard.wide { grid-column:span 2; }
+  @media (max-width:900px) { .contact { grid-template-columns:1fr 1fr; } .ccard.wide { grid-column:1 / -1; } }
+  @media (max-width:560px) { .contact { grid-template-columns:1fr; } }
   .ccard { background:#fff; padding:28px 32px; border-radius:4px; text-decoration:none; display:flex; flex-direction:column; gap:6px; border-top:6px solid var(--navy); }
   .ccard:nth-child(even) { border-top-color:var(--orange); }
   .ccard:hover { color:var(--navy); box-shadow:0 6px 20px rgba(30,34,64,.10); }
@@ -237,7 +240,7 @@
       <span class="clabel">Telefon</span>
       <span class="cval">+48 530 537 757</span>
     </a>
-    <a class="ccard" href="mailto:contact@improimpro.com">
+    <a class="ccard wide" href="mailto:contact@improimpro.com">
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F2632E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M22 7l-10 6L2 7"></path></svg>
       <span class="clabel">E-mail</span>
       <span class="cval">contact@improimpro.com</span>
