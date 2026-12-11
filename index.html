@@ -8,7 +8,7 @@
 <meta property="og:title" content="Sala warsztatowa na wynajem – Kredytowa 8, Warszawa">
 <meta property="og:description" content="Jasna sala 30 m² w centrum Warszawy na spotkania, szkolenia, warsztaty i próby. Rezerwacja i płatność online.">
 <meta property="og:image" content="img/sala-hero.jpg">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -31,7 +31,7 @@
   /* nagłówek */
   header.top { display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; padding-top:24px; padding-bottom:24px; }
   .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
-  .logo { width:40px; height:40px; background:var(--navy); box-shadow:6px 6px 0 var(--orange); color:#fff; font:700 10px/1.05 'Space Grotesk', sans-serif; display:flex; align-items:center; justify-content:center; text-align:center; }
+  .logo { width:44px; height:44px; display:block; }
   .brand span { font:700 18px 'Space Grotesk', sans-serif; margin-left:6px; }
   nav { display:flex; flex-wrap:wrap; gap:24px; align-items:center; font-weight:500; font-size:15px; }
   nav a { text-decoration:none; }
@@ -107,12 +107,12 @@
 <body>
 
 <header class="top container">
-  <a class="brand" href="#"><div class="logo">I'MPRO<br>IMPRO</div><span>Sala Kredytowa 8</span></a>
+  <a class="brand" href="#"><img class="logo" src="logo.svg" alt="I'MPRO IMPRO" width="44" height="44"><span>Sala Kredytowa 8</span></a>
   <nav>
     <a href="#sala">Sala</a>
     <a href="#galeria">Galeria</a>
     <a href="#cennik">Cennik</a>
-    <a class="btn btn-orange" href="#rezerwacja">Zarezerwuj termin</a>
+    <a class="btn btn-orange" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Zarezerwuj termin</a>
   </nav>
 </header>
 
@@ -213,7 +213,7 @@
       <button class="tab" role="tab" id="tab-proba" aria-selected="false" data-typ="proba">Próba teatralna / impro</button>
     </div>
     <div class="frame">
-      <iframe id="booking" title="Formularz rezerwacji sali" src="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec?typ=warsztat&embed=1" loading="lazy"></iframe>
+      <iframe id="booking" title="Formularz rezerwacji sali" src="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec?typ=warsztat&embed=1"></iframe>
       <p class="fallback">Formularz się nie wyświetla? <a id="openForm" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Otwórz go w nowej karcie →</a></p>
     </div>
     <p class="q">Pytania? <a href="mailto:contact@improimpro.com"><strong>contact@improimpro.com</strong></a></p>
