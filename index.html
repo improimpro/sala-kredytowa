@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala warsztatowa na wynajem – Kredytowa 8, Warszawa | I'MPRO IMPRO</title>
+<meta name="description" content="Jasna sala 30 m² w centrum Warszawy (ul. Kredytowa 8/29) na spotkania, szkolenia, warsztaty i próby. Wolne terminy, cena i płatność online.">
+<meta property="og:title" content="Sala warsztatowa na wynajem – Kredytowa 8, Warszawa">
+<meta property="og:description" content="Jasna sala 30 m² w centrum Warszawy na spotkania, szkolenia, warsztaty i próby. Rezerwacja i płatność online.">
+<meta property="og:image" content="img/sala-hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#1E2240; --orange:#F2632E; --bg:#F7F5F0; --muted:#3D4160; --light:#C9CBDA; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--navy); font-family:Inter, sans-serif; font-size:17px; line-height:1.6; }
+  h1, h2, h3 { font-family:'Space Grotesk', sans-serif; }
+  a { color:var(--navy); }
+  a:hover { color:#C9461A; }
+  img { max-width:100%; }
+  .container { max-width:1240px; margin:0 auto; padding-left:32px; padding-right:32px; }
+  .btn { display:inline-block; text-decoration:none; padding:16px 28px; border-radius:999px; font-weight:600; text-align:center; }
+  .btn-dark { background:var(--navy); color:#fff; }
+  .btn-dark:hover { color:#fff; background:#2C3160; }
+  .btn-outline { border:2px solid var(--navy); padding:14px 26px; }
+  .btn-orange { background:var(--orange); color:var(--navy); padding:10px 20px; }
+
+  /* nagłówek */
+  header.top { display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; padding-top:24px; padding-bottom:24px; }
+  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .logo { width:40px; height:40px; background:var(--navy); box-shadow:6px 6px 0 var(--orange); color:#fff; font:700 10px/1.05 'Space Grotesk', sans-serif; display:flex; align-items:center; justify-content:center; text-align:center; }
+  .brand span { font:700 18px 'Space Grotesk', sans-serif; margin-left:6px; }
+  nav { display:flex; flex-wrap:wrap; gap:24px; align-items:center; font-weight:500; font-size:15px; }
+  nav a { text-decoration:none; }
+
+  /* hero */
+  .hero { display:flex; flex-wrap:wrap; gap:56px; align-items:center; padding-top:32px; padding-bottom:72px; }
+  .hero > div { flex:1 1 440px; min-width:0; }
+  .tag { margin:0 0 16px; display:inline-block; background:var(--navy); color:#fff; font-size:13px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:6px 12px; }
+  .hero h1 { margin:0 0 24px; font-size:clamp(40px, 6vw, 64px); line-height:1.02; letter-spacing:-.02em; }
+  .hero p.lead { margin:0 0 32px; font-size:20px; max-width:520px; color:var(--muted); }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; }
+  .hero img { display:block; width:100%; height:560px; object-fit:cover; border-radius:4px; box-shadow:16px 16px 0 var(--orange); }
+
+  /* liczby */
+  .stats { background:var(--navy); color:#fff; }
+  .stats .container { display:flex; flex-wrap:wrap; gap:32px; justify-content:space-between; padding-top:40px; padding-bottom:40px; }
+  .stats .container > div { flex:1 1 200px; }
+  .stat { font:700 40px 'Space Grotesk', sans-serif; color:var(--orange); }
+
+  section h2 { margin:0 0 12px; font-size:clamp(32px, 4vw, 44px); line-height:1.1; }
+  .sub { margin:0 0 40px; max-width:640px; color:var(--muted); }
+  .cards { display:flex; flex-wrap:wrap; gap:24px; }
+  .card { flex:1 1 300px; background:#fff; padding:32px; border-radius:4px; }
+  .card h3 { margin:16px 0 8px; font-size:24px; }
+  .card p { margin:0; color:var(--muted); }
+
+  .equip { display:flex; flex-wrap:wrap; gap:56px; align-items:center; padding-top:48px; padding-bottom:48px; }
+  .equip .pics { flex:1 1 400px; min-width:0; display:flex; gap:16px; }
+  .equip .pics img { flex:1 1 0; min-width:0; height:420px; object-fit:cover; border-radius:4px; }
+  .equip .pics img + img { margin-top:48px; }
+  .equip > div:last-child { flex:1 1 400px; min-width:0; }
+  .equip ul { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:14px; }
+  .equip li { display:flex; gap:12px; }
+  .equip li::before { content:'—'; color:var(--orange); font-weight:700; }
+
+  .gallery { display:flex; flex-wrap:wrap; gap:16px; }
+  .gallery img { flex:1 1 200px; min-width:0; height:360px; object-fit:cover; border-radius:4px; }
+
+  .prices { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; }
+  .price { background:#fff; padding:32px; border-radius:4px; border-top:6px solid var(--navy); }
+  .price:nth-child(even) { border-top-color:var(--orange); }
+  .price h3 { margin:0 0 8px; font-size:22px; }
+  .price .amt { font:700 40px 'Space Grotesk', sans-serif; }
+  .price p { margin:8px 0 0; color:var(--muted); }
+  .price.dark { background:var(--navy); color:#fff; border-top-color:var(--orange); }
+  .price.dark p { color:var(--light); }
+
+  /* rezerwacja */
+  .booking { background:var(--orange); }
+  .booking .container { padding-top:80px; padding-bottom:80px; }
+  .booking h2 { font-size:clamp(36px, 5vw, 52px); line-height:1.05; margin:0 0 16px; }
+  .booking .intro { margin:0 0 24px; font-size:20px; max-width:640px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 -1px; }
+  .tab { font:600 16px Inter, sans-serif; border:0; cursor:pointer; padding:14px 22px; border-radius:8px 8px 0 0; background:rgba(30,34,64,.12); color:var(--navy); }
+  .tab[aria-selected="true"] { background:var(--bg); }
+  .frame { background:var(--bg); border-radius:0 8px 8px 8px; padding:8px; }
+  .frame iframe { display:block; width:100%; height:1900px; border:0; }
+  .frame .fallback { margin:8px 12px 12px; font-size:14px; color:var(--muted); }
+  .booking .q { margin:20px 0 0; font-size:15px; }
+
+  footer.site { background:var(--navy); color:var(--light); font-size:15px; }
+  footer.site .container { display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; padding-top:32px; padding-bottom:32px; }
+  footer.site a { color:#fff; }
+
+  @media (max-width:640px) {
+    .container { padding-left:18px; padding-right:18px; }
+    .hero img { height:360px; box-shadow:10px 10px 0 var(--orange); }
+    .equip .pics img { height:280px; }
+    .gallery img { height:260px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top container">
+  <a class="brand" href="#"><div class="logo">I'MPRO<br>IMPRO</div><span>Sala Kredytowa 8</span></a>
+  <nav>
+    <a href="#sala">Sala</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#cennik">Cennik</a>
+    <a class="btn btn-orange" href="#rezerwacja">Zarezerwuj termin</a>
+  </nav>
+</header>
+
+<section class="hero container">
+  <div>
+    <p class="tag">Wynajem sali · centrum Warszawy</p>
+    <h1>Jasna sala na spotkania, szkolenia i warsztaty</h1>
+    <p class="lead">Przestronne 30 m² z dużymi oknami, parkietem i swobodną przestrzenią do pracy w ruchu. Ul. Kredytowa 8/29 – w samym sercu miasta.</p>
+    <div class="actions">
+      <a class="btn btn-dark" href="#rezerwacja">Sprawdź wolne terminy</a>
+      <a class="btn btn-outline" href="#galeria">Zobacz zdjęcia</a>
+    </div>
+  </div>
+  <div>
+    <img src="img/sala-hero.jpg" alt="Sala z dwoma stołami i krzesłami, oświetlona słońcem" width="1200" height="1600">
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div><div class="stat">30 m²</div><div>otwartej przestrzeni</div></div>
+    <div><div class="stat">do 16 osób</div><div>w kręgu, ok. 8 przy stole</div></div>
+    <div><div class="stat">Centrum</div><div>ul. Kredytowa 8/29</div></div>
+    <div><div class="stat">Na godziny</div><div>lub stała, cykliczna rezerwacja</div></div>
+  </div>
+</section>
+
+<section id="sala" class="container" style="padding-top:96px; padding-bottom:48px">
+  <h2>Do czego służy sala</h2>
+  <p class="sub">Na co dzień prowadzimy tu warsztaty improwizacji stosowanej, więc sala jest przygotowana do pracy z grupą – zarówno przy stole, jak i w ruchu.</p>
+  <div class="cards">
+    <div class="card">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F2632E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="1"></rect><path d="M7 18v3M17 18v3M8 5h8"></path></svg>
+      <h3>Spotkania</h3>
+      <p>Spotkania zespołu, sesje strategiczne, rekrutacje i rozmowy z klientami. Dwa łączone stoły na kółkach ustawisz w kilka sekund.</p>
+    </div>
+    <div class="card">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F2632E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1"></rect><path d="M12 16v4M8 20h8M7 9h6M7 12h10"></path></svg>
+      <h3>Szkolenia</h3>
+      <p>Kameralne szkolenia dla małych grup. Flipchart na ścianie, dużo dziennego światła i spokojna, skupiona atmosfera.</p>
+    </div>
+    <div class="card">
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F2632E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><circle cx="5" cy="12" r="2"></circle><circle cx="19" cy="12" r="2"></circle><circle cx="12" cy="19" r="2"></circle><path d="M8 8l-1 2M16 8l1 2M8 16l-1-2M16 16l1-2"></path></svg>
+      <h3>Warsztaty</h3>
+      <p>Warsztaty rozwojowe, próby grup improwizacji, zajęcia ruchowe. Pusta podłoga i krzesła składane – sala zamienia się w scenę.</p>
+    </div>
+  </div>
+</section>
+
+<section class="equip container">
+  <div class="pics">
+    <img src="img/sala-uklad-stol.jpg" alt="Sala w układzie ze stołem" loading="lazy" width="1200" height="1600">
+    <img src="img/sala-uklad-krag.jpg" alt="Sala w układzie krzeseł w krąg" loading="lazy" width="1200" height="1600">
+  </div>
+  <div>
+    <h2 style="margin-bottom:24px">Co jest na miejscu</h2>
+    <ul>
+      <li>Dwa stoły na kółkach, łączone w jeden duży blat</li>
+      <li>Ok. 20 krzeseł składanych</li>
+      <li>Flipchart</li>
+      <li>Duże okna i wyjście na balkon – dużo dziennego światła</li>
+      <li>Wentylator sufitowy, lampy stojące</li>
+      <li>Głośnik bluetooth</li>
+      <li>Biblioteczka z literaturą o rozwoju i komunikacji</li>
+    </ul>
+  </div>
+</section>
+
+<section id="galeria" class="container" style="padding-top:72px; padding-bottom:48px">
+  <h2 style="margin-bottom:32px">Galeria</h2>
+  <div class="gallery">
+    <img src="img/galeria-stol-okno.jpg" alt="Stół i krzesła przy oknie" loading="lazy" width="1200" height="1600">
+    <img src="img/galeria-krag-krzesel.jpg" alt="Krąg krzeseł, widok od drzwi" loading="lazy" width="1200" height="1600">
+    <img src="img/galeria-jasna-sala.jpg" alt="Jasna sala z krzesłami ustawionymi w krąg" loading="lazy" width="1200" height="1600">
+    <img src="img/galeria-rollup.jpg" alt="Krzesła przy roll-upie I'MPRO IMPRO" loading="lazy" width="1200" height="1600">
+    <img src="img/galeria-polki.jpg" alt="Półki z książkami i krzesła" loading="lazy" width="1200" height="1600">
+  </div>
+</section>
+
+<section id="cennik" class="container" style="padding-top:72px; padding-bottom:72px">
+  <h2>Cennik</h2>
+  <p class="sub" style="max-width:720px; margin-bottom:32px">Ceny netto, do których doliczamy 23% VAT. Nie musisz wybierać pakietu – formularz rezerwacji sam policzy najkorzystniejszy wariant dla wybranych godzin. Przy stałej, cyklicznej rezerwacji przygotujemy indywidualną ofertę.</p>
+  <div class="prices">
+    <div class="price"><h3>Godzina</h3><div class="amt">100 zł</div><p>za godzinę pn–pt, minimum 2 h · w weekend 120 zł</p></div>
+    <div class="price"><h3>Pakiet do 4 h</h3><div class="amt">350 zł</div><p>pn–pt w dzień lub wieczorem · w weekend 400 zł</p></div>
+    <div class="price"><h3>Cały dzień</h3><div class="amt">600 zł</div><p>9:00–17:00 pn–pt · w weekend 700 zł</p></div>
+    <div class="price"><h3>Dodatkowa godzina</h3><div class="amt">80 zł</div><p>do pakietu 4 h lub wejście od 8:00</p></div>
+    <div class="price dark"><h3>Próby teatralne i impro</h3><div class="amt">65 zł</div><p>za godzinę · pn–pt 17–22 · próby 2 h w blokach 17–20 lub 20–22</p></div>
+  </div>
+</section>
+
+<section id="rezerwacja" class="booking">
+  <div class="container">
+    <h2>Zarezerwuj salę online</h2>
+    <p class="intro">Wybierz wolne godziny w kalendarzu – jeden lub kilka dni. Cenę zobaczysz od razu, a po płatności online termin jest Twój i dostajesz potwierdzenie mailem.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-warsztat" aria-selected="true" data-typ="warsztat">Spotkanie, warsztat, szkolenie</button>
+      <button class="tab" role="tab" id="tab-proba" aria-selected="false" data-typ="proba">Próba teatralna / impro</button>
+    </div>
+    <div class="frame">
+      <iframe id="booking" title="Formularz rezerwacji sali" src="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec?embed=1" loading="lazy"></iframe>
+      <p class="fallback">Formularz się nie wyświetla? <a id="openForm" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Otwórz go w nowej karcie →</a></p>
+    </div>
+    <p class="q">Pytania? <a href="mailto:contact@improimpro.com"><strong>contact@improimpro.com</strong></a></p>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">
+    <span>I'MPRO IMPRO · ul. Kredytowa 8/29, Warszawa · <a href="mailto:contact@improimpro.com">contact@improimpro.com</a></span>
+    <span>professional skills through improvisation</span>
+  </div>
+</footer>
+
+<script>
+  // Formularz rezerwacji (Google Apps Script) osadzony w ramce; zakładki przełączają rodzaj rezerwacji.
+  (function () {
+    var FORM = 'https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec';
+    var frame = document.getElementById('booking');
+    var open = document.getElementById('openForm');
+    var current = 'warsztat';
+    function show(typ, scroll) {
+      if (typ === current && !scroll) return;
+      current = typ;
+      document.querySelectorAll('.tab').forEach(function (t) { t.setAttribute('aria-selected', t.dataset.typ === typ ? 'true' : 'false'); });
+      var q = typ === 'proba' ? '?typ=proba' : '';
+      frame.src = FORM + (q ? q + '&embed=1' : '?embed=1');
+      open.href = FORM + q;
+      if (scroll) document.getElementById('rezerwacja').scrollIntoView({ behavior: 'smooth' });
+    }
+    document.querySelectorAll('.tab').forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.typ); }); });
+    if (/[#&?]proba\b/.test(location.hash + location.search)) show('proba');
+    // Wiadomości z formularza: dopasowanie wysokości ramki i przełączenie zakładki.
+    window.addEventListener('message', function (e) {
+      if (!/\.googleusercontent\.com$|^https:\/\/script\.google\.com$/.test(e.origin)) return;
+      var d = e.data || {};
+      if (d.type === 'sala-height' && d.h > 300) frame.style.height = (d.h + 24) + 'px';
+      if (d.type === 'sala-switch' && (d.typ === 'proba' || d.typ === 'warsztat')) show(d.typ, true);
+    });
+  })();
+</script>
+</body>
+</html>
