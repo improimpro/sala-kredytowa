@@ -67,8 +67,9 @@
   .equip li { display:flex; gap:12px; }
   .equip li::before { content:'—'; color:var(--orange); font-weight:700; }
 
-  .gallery { display:flex; flex-wrap:wrap; gap:16px; }
-  .gallery img { flex:1 1 200px; min-width:0; height:360px; object-fit:cover; border-radius:4px; }
+  .gallery { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px; }
+  .gallery img { width:100%; height:auto; aspect-ratio:3 / 4; object-fit:cover; border-radius:4px; display:block; }
+  @media (max-width:820px) { .gallery { grid-template-columns:1fr; } .gallery img { aspect-ratio:4 / 3; } }
 
   .prices { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; }
   .price { background:#fff; padding:32px; border-radius:4px; border-top:6px solid var(--navy); }
@@ -108,7 +109,6 @@
     .container { padding-left:18px; padding-right:18px; }
     .hero img { height:360px; box-shadow:10px 10px 0 var(--orange); }
     .equip .pics img { height:280px; }
-    .gallery img { height:260px; }
   }
 </style>
 </head>
@@ -129,7 +129,7 @@
   <div>
     <p class="tag">Wynajem sali · centrum Warszawy</p>
     <h1>Jasna sala na szkolenia, warsztaty i spotkania</h1>
-    <p class="lead">Przestronne 30 m² z dużymi oknami, parkietem i swobodną przestrzenią do pracy. Kredytowa 8 – w samym sercu miasta.</p>
+    <p class="lead">Przestronna sala z dużymi oknami, parkietem i elastyczną przestrzenią do pracy. Kredytowa 8 – w samym sercu miasta.</p>
     <div class="actions">
       <a class="btn btn-dark" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Sprawdź wolne terminy</a>
       <a class="btn btn-outline" href="#galeria">Zobacz zdjęcia</a>
@@ -143,8 +143,8 @@
 <section class="stats">
   <div class="container">
     <div><div class="stat">30 m²</div><div>otwartej przestrzeni</div></div>
-    <div><div class="stat">do 16 osób</div><div>w kręgu, ok. 8 przy stole</div></div>
-    <div><div class="stat">Centrum</div><div>ul. Kredytowa 8/29</div></div>
+    <div><div class="stat">do 18 osób</div><div>w kręgu, ok. 10 przy stole</div></div>
+    <div><div class="stat">Centrum</div><div>2 linie metra + tramwaje</div></div>
     <div><div class="stat">Na godziny</div><div>lub stała, cykliczna rezerwacja</div></div>
   </div>
 </section>
@@ -195,13 +195,14 @@
   <div>
     <h2 style="margin-bottom:24px">Co jest na miejscu</h2>
     <ul>
-      <li>Dwa stoły na kółkach, łączone w jeden duży blat</li>
-      <li>Ok. 20 krzeseł składanych</li>
-      <li>Flipchart</li>
+      <li>Dwa mobilne stoły (można wynieść), łączone w jeden duży blat</li>
+      <li>20 składanych krzeseł</li>
+      <li>Miejsce na flipchart</li>
       <li>Duże okna i wyjście na balkon – dużo dziennego światła</li>
-      <li>Wentylator sufitowy, lampy stojące</li>
-      <li>Głośnik bluetooth</li>
+      <li>Wentylator sufitowy, lampy stojące, głośnik bluetooth</li>
+      <li>Miejsce w sali (i w korytarzu) na przekąski, kawę i herbatę</li>
       <li>Biblioteczka z literaturą o rozwoju i komunikacji</li>
+      <li>Dostęp do w pełni wyposażonej kuchni i łazienki</li>
     </ul>
   </div>
 </section>
@@ -209,11 +210,9 @@
 <section id="galeria" class="container" style="padding-top:72px; padding-bottom:48px">
   <h2 style="margin-bottom:32px">Galeria</h2>
   <div class="gallery">
-    <img src="img/galeria-stol-okno.jpg" alt="Stół i krzesła przy oknie" loading="lazy" width="1200" height="1600">
     <img src="img/galeria-krag-krzesel.jpg" alt="Krąg krzeseł, widok od drzwi" loading="lazy" width="1200" height="1600">
     <img src="img/galeria-jasna-sala.jpg" alt="Jasna sala z krzesłami ustawionymi w krąg" loading="lazy" width="1200" height="1600">
     <img src="img/galeria-rollup.jpg" alt="Krzesła przy roll-upie I'MPRO IMPRO" loading="lazy" width="1200" height="1600">
-    <img src="img/galeria-polki.jpg" alt="Półki z książkami i krzesła" loading="lazy" width="1200" height="1600">
   </div>
 </section>
 
