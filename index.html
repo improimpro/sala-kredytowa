@@ -119,10 +119,10 @@
 <section class="hero container">
   <div>
     <p class="tag">Wynajem sali · centrum Warszawy</p>
-    <h1>Jasna sala na spotkania, szkolenia i warsztaty</h1>
-    <p class="lead">Przestronne 30 m² z dużymi oknami, parkietem i swobodną przestrzenią do pracy w ruchu. Ul. Kredytowa 8/29 – w samym sercu miasta.</p>
+    <h1>Jasna sala na warsztaty i spotkania</h1>
+    <p class="lead">Przestronne 30 m² z dużymi oknami, parkietem i swobodną przestrzenią do pracy. Kredytowa 8 – w samym sercu miasta.</p>
     <div class="actions">
-      <a class="btn btn-dark" href="#rezerwacja">Sprawdź wolne terminy</a>
+      <a class="btn btn-dark" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Sprawdź wolne terminy</a>
       <a class="btn btn-outline" href="#galeria">Zobacz zdjęcia</a>
     </div>
   </div>
@@ -159,6 +159,22 @@
       <h3>Warsztaty</h3>
       <p>Warsztaty rozwojowe, próby grup improwizacji, zajęcia ruchowe. Pusta podłoga i krzesła składane – sala zamienia się w scenę.</p>
     </div>
+  </div>
+</section>
+
+<section id="rezerwacja" class="booking">
+  <div class="container">
+    <h2>Zarezerwuj salę online</h2>
+    <p class="intro">Wybierz wolne godziny w kalendarzu – jeden lub kilka dni. Cenę zobaczysz od razu, a po płatności online termin jest Twój i dostajesz potwierdzenie mailem.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-warsztat" aria-selected="true" data-typ="warsztat">Spotkanie, warsztat, szkolenie</button>
+      <button class="tab" role="tab" id="tab-proba" aria-selected="false" data-typ="proba">Próba teatralna / impro</button>
+    </div>
+    <div class="frame">
+      <iframe id="booking" title="Formularz rezerwacji sali" src="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec?typ=warsztat&embed=1"></iframe>
+      <p class="fallback">Formularz się nie wyświetla? <a id="openForm" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Otwórz go w nowej karcie →</a></p>
+    </div>
+    <p class="q">Pytania? <a href="mailto:contact@improimpro.com"><strong>contact@improimpro.com</strong></a></p>
   </div>
 </section>
 
@@ -200,25 +216,9 @@
     <div class="price"><h3>Pakiet do 4 h</h3><div class="amt">350 zł</div><p>pn–pt w dzień lub wieczorem · w weekend 400 zł</p></div>
     <div class="price"><h3>Cały dzień</h3><div class="amt">600 zł</div><p>9:00–17:00 pn–pt · w weekend 700 zł</p></div>
     <div class="price"><h3>Dodatkowa godzina</h3><div class="amt">80 zł</div><p>do pakietu 4 h lub wejście od 8:00</p></div>
-    <div class="price dark"><h3>Próby teatralne i impro</h3><div class="amt">65 zł</div><p>za godzinę · pn–pt 17–22 · próby 2 h w blokach 17–20 lub 20–22</p></div>
   </div>
 </section>
 
-<section id="rezerwacja" class="booking">
-  <div class="container">
-    <h2>Zarezerwuj salę online</h2>
-    <p class="intro">Wybierz wolne godziny w kalendarzu – jeden lub kilka dni. Cenę zobaczysz od razu, a po płatności online termin jest Twój i dostajesz potwierdzenie mailem.</p>
-    <div class="tabs" role="tablist">
-      <button class="tab" role="tab" id="tab-warsztat" aria-selected="true" data-typ="warsztat">Spotkanie, warsztat, szkolenie</button>
-      <button class="tab" role="tab" id="tab-proba" aria-selected="false" data-typ="proba">Próba teatralna / impro</button>
-    </div>
-    <div class="frame">
-      <iframe id="booking" title="Formularz rezerwacji sali" src="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec?typ=warsztat&embed=1"></iframe>
-      <p class="fallback">Formularz się nie wyświetla? <a id="openForm" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Otwórz go w nowej karcie →</a></p>
-    </div>
-    <p class="q">Pytania? <a href="mailto:contact@improimpro.com"><strong>contact@improimpro.com</strong></a></p>
-  </div>
-</section>
 
 <footer class="site">
   <div class="container">
