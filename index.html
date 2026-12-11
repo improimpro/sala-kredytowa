@@ -95,6 +95,8 @@
   .frame .fallback { margin:8px 12px 12px; font-size:14px; color:var(--muted); }
   .booking .q { margin:20px 0 0; font-size:15px; }
 
+  .loc { margin-top:48px; }
+  .loc-h { margin:0 0 8px; font-size:26px; }
   .map { border-radius:4px; overflow:hidden; background:#E3E0D8; aspect-ratio:16 / 7; min-height:320px; }
   .map iframe { display:block; width:100%; height:100%; border:0; }
   .contact { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr); gap:24px; }
@@ -124,7 +126,6 @@
     <a href="#galeria">Galeria</a>
     <a href="#cennik">Cennik</a>
     <a href="#kontakt">Kontakt</a>
-    <a href="#lokalizacja">Lokalizacja</a>
     <a class="btn btn-orange" href="https://script.google.com/macros/s/AKfycbyvP-bsbx7ScLMnA89wJaP3802snwWwBHQ5D-Za_n67D_H3geK0yX251_Ypqcem5YpS/exec" target="_blank" rel="noopener">Zarezerwuj termin</a>
   </nav>
 </header>
@@ -240,7 +241,7 @@
 </section>
 
 
-<section id="kontakt" class="container" style="padding-top:24px; padding-bottom:56px">
+<section id="kontakt" class="container" style="padding-top:24px; padding-bottom:88px">
   <h2>Kontakt</h2>
   <p class="sub" style="margin-bottom:32px">Masz pytania o salę, chcesz ją obejrzeć albo umówić stałą, cykliczną rezerwację? Zadzwoń lub napisz.</p>
   <div class="contact">
@@ -260,16 +261,17 @@
       <span class="cval">ul. Kredytowa 8/29<br>00-062 Warszawa</span>
     </a>
   </div>
-</section>
 
-<section id="lokalizacja" class="container" style="padding-top:24px; padding-bottom:88px">
-  <h2>Lokalizacja</h2>
-  <p class="sub" style="margin-bottom:28px">Ul. Kredytowa 8/29, 00-062 Warszawa – ścisłe centrum, kilka minut pieszo od metra Świętokrzyska (M1 i M2) i przystanków tramwajowych.</p>
+  <div id="lokalizacja" class="loc">
+  <h3 class="loc-h">Jak dojechać</h3>
+  <p class="sub" style="margin-bottom:20px">Ul. Kredytowa 8/29, 00-062 Warszawa – ścisłe centrum, kilka minut pieszo od metra Świętokrzyska (M1 i M2) i przystanków tramwajowych.</p>
   <div class="map">
     <iframe title="Mapa – Kredytowa 8, Warszawa" src="https://www.google.com/maps?q=I%27MPRO+IMPRO+-+warsztaty+i+spektakle+improwizacji,+Kredytowa+8,+Warszawa&amp;ll=52.2379209,21.00963&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
   </div>
   <p style="margin:16px 0 0"><a class="btn btn-outline" href="https://maps.app.goo.gl/xkDQqA1HHWA5rVpg7" target="_blank" rel="noopener">Otwórz w Mapach Google</a></p>
+  </div>
 </section>
+
 
 <footer class="site">
   <div class="container">
